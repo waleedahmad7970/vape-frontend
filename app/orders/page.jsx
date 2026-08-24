@@ -1,0 +1,2 @@
+import { Footer, Header } from '@/components/storefront'
+export default function OrdersPage(){return <main><Header/><section className="mx-auto max-w-3xl px-5 py-20 sm-6 lg-28"><p className="text-xs font-bold uppercase tracking-[.2em] text-accent">Order history</p><h1 className="mt-3 font-serif text-7xl tracking-[-.07em]">Your orders.</h1><div className="mt-10 border border-border p-8 text-sm text-muted-foreground">Sign in to see order status, tracking, and previous purchases.</div></section><Footer/></main>}

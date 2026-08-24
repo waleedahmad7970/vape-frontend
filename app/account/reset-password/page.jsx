@@ -1,0 +1,4 @@
+'use client'
+import { useState } from 'react'
+import { AuthFooter, AuthShell, AuthSubmit, PasswordField } from '@/components/auth-shell'
+export default function ResetPasswordPage() { const [done, setDone] = useState(false); return <AuthShell eyebrow="Secure reset" title="Choose a new password." copy="Use at least eight characters, then sign in with your updated details."><form onSubmit={e => { e.preventDefault(); setDone(true) }} className="mt-8 flex flex-col gap-5">{done && <p className="auth-success">Password updated. You can sign in now.</p>}<PasswordField value="" onChange={() => {}} label="New password" /><PasswordField value="" onChange={() => {}} label="Confirm password" /><AuthSubmit pending={false}>Update password</AuthSubmit></form><AuthFooter prompt="Ready to continue?" link="Sign in" href="/account" /></AuthShell> }
